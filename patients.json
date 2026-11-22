@@ -48,16 +48,5 @@
         "weight": 75,
         "bmi": 31.22,
         "verdict": "Obese"
-    },
-    "P0013": {
-        "id": "P0013",
-        "name": "Abhi",
-        "city": "Pune",
-        "age": 22,
-        "gender": "male",
-        "height": 1.75,
-        "weight": 85.0,
-        "bmi": 27.76,
-        "verdict": "Overweight"
     }
 }
