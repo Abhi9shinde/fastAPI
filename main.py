@@ -22,18 +22,16 @@ class Patient(BaseModel):
     ]
 
     @computed_field
-    @property
-    def bmi(self) -> float:
+    def bmii(self) -> float:
         return round(self.weight / (self.height**2), 2)
 
     @computed_field
-    @property
     def verdict(self) -> str:
-        if self.bmi < 18.5:
+        if self.bmii < 18.5:
             return "Underweight"
-        elif 18.5 <= self.bmi < 25:
+        elif 18.5 <= self.bmii < 25:
             return "Normal weight"
-        elif 25 <= self.bmi < 30:
+        elif 25 <= self.bmii < 30:
             return "Overweight"
         else:
             return "Obese"

@@ -48,5 +48,16 @@
         "weight": 75,
         "bmi": 31.22,
         "verdict": "Obese"
+    },
+    "P0011": {
+        "id": "P0011",
+        "name": "Abhinav",
+        "city": "Pune",
+        "age": 22,
+        "gender": "male",
+        "height": 1.75,
+        "weight": 70.0,
+        "bmii": 22.86,
+        "verdict": "Normal weight"
     }
 }
