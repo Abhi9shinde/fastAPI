@@ -1,3 +1,6 @@
+# to run: fastapi dev main.py
+# or uvicorn main:app --reload
+
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import JSONResponse
 import json
